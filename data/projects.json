@@ -2,19 +2,45 @@
   "projects": [
     {
       "id": 1,
-      "title": "Browser Extension — Scroll-Based Video Volume Control",
-      "description": "Browser extension that allows users to control video volume using the mouse scroll wheel. Detects embedded video players and adjusts the volume in real time without interfering with native controls.",
-      "category": "frontend",
-      "image": "assets/images/projects/scroll.png",
-      "date": "2025",
-      "technologies": ["JavaScript", "HTML", "CSS", "DOM API", "Chrome Extension API"],
+      "title": "Subscription Tracker API",
+      "description": "Production-ready RESTful API for tracking and managing recurring subscriptions. Features JWT authentication, automated email reminders via Upstash Workflows, full CRUD operations, bot detection and rate limiting with Arcjet, and a modular MVC architecture.",
+      "category": "backend",
+      "image": "assets/images/projects/subscription.png",
+      "date": "2026",
+      "technologies": ["Node.js", "Express.js", "MongoDB", "JWT", "Upstash", "Arcjet", "Nodemailer"],
       "links": {
         "demo": "#",
-        "github": "https://github.com/Dpinto9/Extension_scroll-volume-videos"
+        "github": "https://github.com/Dpinto9/subscrition-tracker"
       }
     },
     {
       "id": 2,
+      "title": "Reflectum — Notion-Style Workspace",
+      "description": "Full-stack Notion-inspired workspace with block-based rich text editing, real-time data handling via Convex, user authentication with Clerk, file uploads via Edge Store, nested pages, archive and restore workflows, and a responsive UI with light and dark themes.",
+      "category": "fullstack",
+      "image": "assets/images/projects/reflectum.png",
+      "date": "2026",
+      "technologies": ["Next.js", "React", "TypeScript", "Convex", "Clerk", "Edge Store", "Tailwind CSS", "shadcn/ui"],
+      "links": {
+        "demo": "#",
+        "github": "https://github.com/Dpinto9/reflectum-app"
+      }
+    },
+    {
+      "id": 3,
+      "title": "Realtime Chat",
+      "description": "Lightweight real-time chat application with room-based messaging and presence, built with Next.js and powered by Upstash Realtime and Upstash Redis. Features input validation with Zod, server-side API routes, and a clean responsive interface.",
+      "category": "fullstack",
+      "image": "assets/images/projects/chat.png",
+      "date": "2026",
+      "technologies": ["Next.js", "TypeScript", "Upstash Redis", "Upstash Realtime", "Tailwind CSS", "Zod"],
+      "links": {
+        "demo": "#",
+        "github": "https://github.com/Dpinto9/realtime_chat"
+      }
+    },
+    {
+      "id": 4,
       "title": "Smart Access Control System (IoT + Cloud)",
       "description": "Complete access-control system integrating an ESP32 IoT device with Google Cloud. Features QR and PIN-based multi-factor authentication, secure API communication, and real-time access logging.",
       "category": "iot",
@@ -27,9 +53,9 @@
       }
     },
     {
-      "id": 3,
+      "id": 5,
       "title": "Wishlist App",
-      "description": "Full-stack web app for managing personal wishlists with collaborative item reservation, real-time synchronization, and intuitive UI.",
+      "description": "Full-stack web app for managing personal wishlists with collaborative item reservation, real-time synchronization via Firebase, and intuitive UI.",
       "category": "fullstack",
       "image": "assets/images/projects/wishlist.png",
       "date": "2025",
@@ -40,35 +66,48 @@
       }
     },
     {
-      "id": 4,
+      "id": 6,
+      "title": "SpinPick — Lucky Wheel Chooser",
+      "description": "Chrome extension that helps users make decisions by spinning a customizable wheel. Add your options, spin, and let it pick. All logic runs locally in the browser with no data collection. Published on the Chrome Web Store.",
+      "category": "frontend",
+      "image": "assets/images/projects/spinpick.png",
+      "date": "2026",
+      "technologies": ["JavaScript", "HTML", "CSS", "Chrome Extension API"],
+      "links": {
+        "demo": "https://chromewebstore.google.com/detail/spinpick-lucky-wheel-choo/jegkkmdeodigdlkigpeobbjmegpigoof",
+        "github": "https://github.com/Dpinto9/SpinPick-Lucky-Wheel-Chooser"
+      }
+    },
+    {
+      "id": 7,
+      "title": "Browser Extension — Scroll-Based Video Volume Control",
+      "description": "Browser extension that allows users to control video volume using the mouse scroll wheel. Detects embedded video players and adjusts the volume in real time without interfering with native controls.",
+      "category": "frontend",
+      "image": "assets/images/projects/scroll.png",
+      "date": "2025",
+      "technologies": ["JavaScript", "HTML", "CSS", "DOM API", "Chrome Extension API"],
+      "links": {
+        "demo": "#",
+        "github": "https://github.com/Dpinto9/Extension_scroll-volume-videos"
+      }
+    },
+    {
+      "id": 8,
       "title": "Sports Facilities Management System (API + CLI)",
       "description": "RESTful API in .NET 8 for managing sports stadiums, including authentication, CRUD operations, and report generation via CLI in multiple formats (CSV, XML, HTML, XSLT).",
       "category": "backend",
       "image": "https://placehold.co/600x400?text=No+Image",
       "date": "2024",
-      "technologies": [".NET 8", "Entity Framework", "Postman", "Visual Studio"],
+      "technologies": [".NET 8", "C#", "Entity Framework", "Postman", "Visual Studio"],
       "links": {
         "demo": "#",
         "github": "https://github.com/Dpinto9/EuroAPI/tree/main"
       }
     },
     {
-      "id": 5,
-      "title": "PHP - Management Platform",
-      "description": "Web platform for managing users with internal token economy, rewards, and an administrative dashboard.",
-      "category": "fullstack",
-      "image": "https://placehold.co/600x400?text=No+Image",
-      "date": "2024",
-      "technologies": ["PHP", "MySQL", "JavaScript", "Bootstrap"],
-      "links": {
-        "demo": "#",
-        "github": "https://github.com/Dpinto9/PHP-management"
-      }
-    },
-    {
-      "id": 6,
+      "id": 9,
       "title": "Vinyl Player",
-      "description": "VinylPlayer-CssJS is a web-based application that emulates the experience of using a vinyl record player. Leveraging only CSS and JavaScript, this project offers a lightweight and visually appealing interface for 'playing' digital audio files. While not a fully functional audio player in the traditional sense, it's a unique demonstration of front-end capabilities, focusing on recreating the aesthetic and interactive elements of a classic vinyl player.",
+      "description": "Web-based application that emulates the experience of a vinyl record player using only CSS and JavaScript. A frontend demonstration of animation, interactivity, and audio handling.",
       "category": "frontend",
       "image": "assets/images/projects/vinyl.png",
       "date": "2024",
@@ -79,13 +118,13 @@
       }
     },
     {
-      "id": 7,
-      "title": "Snake Game - Web",
-      "description": "A modern, browser-based take on the timeless snake game, built with HTML, CSS and vanilla JavaScript. The project delivers a fully interactive experience: the player navigates the snake around the grid, eats the food items to grow longer, and must avoid colliding with its own tail or the boundaries.",
+      "id": 10,
+      "title": "Snake Game",
+      "description": "A modern browser-based take on the classic snake game built with vanilla JavaScript. The player navigates the snake around the grid, eats food to grow, and must avoid colliding with walls or itself.",
       "category": "frontend",
       "image": "assets/images/projects/snake.png",
       "date": "2024",
-      "technologies": ["CSS", "JavaScript", "HTML"],
+      "technologies": ["JavaScript", "HTML", "CSS"],
       "links": {
         "demo": "https://dpinto9.github.io/Snake-Game-v2/",
         "github": "https://github.com/Dpinto9/Snake-Game-v2"
