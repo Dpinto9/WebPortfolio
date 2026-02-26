@@ -5,9 +5,17 @@
       "title": "Subscription Tracker API",
       "description": "Production-ready RESTful API for tracking and managing recurring subscriptions. Features JWT authentication, automated email reminders via Upstash Workflows, full CRUD operations, bot detection and rate limiting with Arcjet, and a modular MVC architecture.",
       "category": "backend",
-      "image": "assets/images/projects/subscription.png",
+      "image": "https://placehold.co/600x400?text=No+Image",
       "date": "2026",
-      "technologies": ["Node.js", "Express.js", "MongoDB", "JWT", "Upstash", "Arcjet", "Nodemailer"],
+      "technologies": [
+        "Node.js",
+        "Express.js",
+        "MongoDB",
+        "JWT",
+        "Upstash",
+        "Arcjet",
+        "Nodemailer"
+      ],
       "links": {
         "demo": "#",
         "github": "https://github.com/Dpinto9/subscrition-tracker"
@@ -18,9 +26,18 @@
       "title": "Reflectum — Notion-Style Workspace",
       "description": "Full-stack Notion-inspired workspace with block-based rich text editing, real-time data handling via Convex, user authentication with Clerk, file uploads via Edge Store, nested pages, archive and restore workflows, and a responsive UI with light and dark themes.",
       "category": "fullstack",
-      "image": "assets/images/projects/reflectum.png",
+      "image": "https://github.com/user-attachments/assets/25cd63cf-afec-4f3e-8cf8-de915f177ba9",
       "date": "2026",
-      "technologies": ["Next.js", "React", "TypeScript", "Convex", "Clerk", "Edge Store", "Tailwind CSS", "shadcn/ui"],
+      "technologies": [
+        "Next.js",
+        "React",
+        "TypeScript",
+        "Convex",
+        "Clerk",
+        "Edge Store",
+        "Tailwind CSS",
+        "shadcn/ui"
+      ],
       "links": {
         "demo": "#",
         "github": "https://github.com/Dpinto9/reflectum-app"
@@ -31,9 +48,16 @@
       "title": "Realtime Chat",
       "description": "Lightweight real-time chat application with room-based messaging and presence, built with Next.js and powered by Upstash Realtime and Upstash Redis. Features input validation with Zod, server-side API routes, and a clean responsive interface.",
       "category": "fullstack",
-      "image": "assets/images/projects/chat.png",
+      "image": "https://github.com/user-attachments/assets/32998e3d-8056-4bb0-86d8-0eaa03d39ffc",
       "date": "2026",
-      "technologies": ["Next.js", "TypeScript", "Upstash Redis", "Upstash Realtime", "Tailwind CSS", "Zod"],
+      "technologies": [
+        "Next.js",
+        "TypeScript",
+        "Upstash Redis",
+        "Upstash Realtime",
+        "Tailwind CSS",
+        "Zod"
+      ],
       "links": {
         "demo": "#",
         "github": "https://github.com/Dpinto9/realtime_chat"
@@ -85,7 +109,13 @@
       "category": "frontend",
       "image": "assets/images/projects/scroll.png",
       "date": "2025",
-      "technologies": ["JavaScript", "HTML", "CSS", "DOM API", "Chrome Extension API"],
+      "technologies": [
+        "JavaScript",
+        "HTML",
+        "CSS",
+        "DOM API",
+        "Chrome Extension API"
+      ],
       "links": {
         "demo": "#",
         "github": "https://github.com/Dpinto9/Extension_scroll-volume-videos"
@@ -98,7 +128,13 @@
       "category": "backend",
       "image": "https://placehold.co/600x400?text=No+Image",
       "date": "2024",
-      "technologies": [".NET 8", "C#", "Entity Framework", "Postman", "Visual Studio"],
+      "technologies": [
+        ".NET 8",
+        "C#",
+        "Entity Framework",
+        "Postman",
+        "Visual Studio"
+      ],
       "links": {
         "demo": "#",
         "github": "https://github.com/Dpinto9/EuroAPI/tree/main"
