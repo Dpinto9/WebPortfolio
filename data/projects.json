@@ -5,7 +5,7 @@
       "title": "DERACKETS Streetwear E-Commerce",
       "description": "Designed and developed a premium streetwear e-commerce platform from concept to production. Built with Next.js, TypeScript, and Tailwind CSS, featuring a responsive storefront, events and products catalog, inventory management, and a modern brand-focused user experience. Optimized for performance, SEO, and mobile-first shopping.",
       "category": "fullstack",
-      "image": "https://placehold.co/600x400?text=Derackets",
+      "image": "assets/images/projects/derackets.png",
       "date": "2026",
       "technologies": [
         "Next.js",
@@ -26,7 +26,7 @@
       "title": "Fátima Pinheiro Massagista",
       "description": "Built a conversion-focused landing page for a massage therapy business, designed to increase client bookings through a clean, calming UI and strong call-to-action flow. Developed with Next.js and deployed on Vercel, prioritizing performance, SEO, and mobile-first design to ensure a smooth user experience across all devices.",
       "category": "frontend",
-      "image": "https://placehold.co/600x400?text=Fatima+Massagista",
+      "image": "assets/images/projects/massagista.png",
       "date": "2026",
       "technologies": ["Next.js", "Tailwind CSS", "Vercel"],
       "links": {
