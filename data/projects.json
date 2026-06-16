@@ -2,6 +2,40 @@
   "projects": [
     {
       "id": 1,
+      "title": "DERACKETS Streetwear E-Commerce",
+      "description": "Designed and developed a premium streetwear e-commerce platform from concept to production. Built with Next.js, TypeScript, and Tailwind CSS, featuring a responsive storefront, events and products catalog, inventory management, and a modern brand-focused user experience. Optimized for performance, SEO, and mobile-first shopping.",
+      "category": "fullstack",
+      "image": "https://placehold.co/600x400?text=Derackets",
+      "date": "2026",
+      "technologies": [
+        "Next.js",
+        "React",
+        "TypeScript",
+        "Tailwind CSS",
+        "Vercel",
+        "MongoDB",
+        "JWT"
+      ],
+      "links": {
+        "demo": "https://derackets.com",
+        "github": "#"
+      }
+    },
+    {
+      "id": 2,
+      "title": "Fátima Pinheiro Massagista",
+      "description": "Built a conversion-focused landing page for a massage therapy business, designed to increase client bookings through a clean, calming UI and strong call-to-action flow. Developed with Next.js and deployed on Vercel, prioritizing performance, SEO, and mobile-first design to ensure a smooth user experience across all devices.",
+      "category": "frontend",
+      "image": "https://placehold.co/600x400?text=Fatima+Massagista",
+      "date": "2026",
+      "technologies": ["Next.js", "Tailwind CSS", "Vercel"],
+      "links": {
+        "demo": "https://www.fatimamassagista.com/",
+        "github": "#"
+      }
+    },
+    {
+      "id": 3,
       "title": "Subscription Tracker API",
       "description": "Production-ready RESTful API for tracking and managing recurring subscriptions. Features JWT authentication, automated email reminders via Upstash Workflows, full CRUD operations, bot detection and rate limiting with Arcjet, and a modular MVC architecture.",
       "category": "backend",
@@ -22,7 +56,7 @@
       }
     },
     {
-      "id": 2,
+      "id": 4,
       "title": "Reflectum — Notion-Style Workspace",
       "description": "Full-stack Notion-inspired workspace with block-based rich text editing, real-time data handling via Convex, user authentication with Clerk, file uploads via Edge Store, nested pages, archive and restore workflows, and a responsive UI with light and dark themes.",
       "category": "fullstack",
@@ -44,7 +78,7 @@
       }
     },
     {
-      "id": 3,
+      "id": 5,
       "title": "Realtime Chat",
       "description": "Lightweight real-time chat application with room-based messaging and presence, built with Next.js and powered by Upstash Realtime and Upstash Redis. Features input validation with Zod, server-side API routes, and a clean responsive interface.",
       "category": "fullstack",
@@ -64,7 +98,7 @@
       }
     },
     {
-      "id": 4,
+      "id": 6,
       "title": "Smart Access Control System (IoT + Cloud)",
       "description": "Complete access-control system integrating an ESP32 IoT device with Google Cloud. Features QR and PIN-based multi-factor authentication, secure API communication, and real-time access logging.",
       "category": "iot",
@@ -77,7 +111,7 @@
       }
     },
     {
-      "id": 5,
+      "id": 7,
       "title": "Wishlist App",
       "description": "Full-stack web app for managing personal wishlists with collaborative item reservation, real-time synchronization via Firebase, and intuitive UI.",
       "category": "fullstack",
@@ -90,7 +124,7 @@
       }
     },
     {
-      "id": 6,
+      "id": 8,
       "title": "SpinPick — Lucky Wheel Chooser",
       "description": "Chrome extension that helps users make decisions by spinning a customizable wheel. Add your options, spin, and let it pick. All logic runs locally in the browser with no data collection. Published on the Chrome Web Store.",
       "category": "frontend",
@@ -103,7 +137,7 @@
       }
     },
     {
-      "id": 7,
+      "id": 9,
       "title": "Browser Extension — Scroll-Based Video Volume Control",
       "description": "Browser extension that allows users to control video volume using the mouse scroll wheel. Detects embedded video players and adjusts the volume in real time without interfering with native controls.",
       "category": "frontend",
@@ -122,7 +156,7 @@
       }
     },
     {
-      "id": 8,
+      "id": 10,
       "title": "Sports Facilities Management System (API + CLI)",
       "description": "RESTful API in .NET 8 for managing sports stadiums, including authentication, CRUD operations, and report generation via CLI in multiple formats (CSV, XML, HTML, XSLT).",
       "category": "backend",
@@ -141,7 +175,7 @@
       }
     },
     {
-      "id": 9,
+      "id": 11,
       "title": "Vinyl Player",
       "description": "Web-based application that emulates the experience of a vinyl record player using only CSS and JavaScript. A frontend demonstration of animation, interactivity, and audio handling.",
       "category": "frontend",
@@ -154,7 +188,7 @@
       }
     },
     {
-      "id": 10,
+      "id": 12,
       "title": "Snake Game",
       "description": "A modern browser-based take on the classic snake game built with vanilla JavaScript. The player navigates the snake around the grid, eats food to grow, and must avoid colliding with walls or itself.",
       "category": "frontend",
