@@ -21,7 +21,7 @@
   .textMiddle,
   .textBottom {
     gap: 0.6rem;
-    letter-spacing: -0.1rem;
+    letter-spacing: var(--h1-space);
     flex-wrap: wrap;
     display: none;
   }
@@ -141,7 +141,7 @@
   .textMiddle,
   .textBottom {
     gap: 0.6rem;
-    letter-spacing: -0.1rem;
+    letter-spacing: var(--h1-space);
     flex-wrap: wrap;
   }
 }
@@ -162,7 +162,7 @@
 
   header h1 {
     font-size: 3rem;
-    letter-spacing: -0.3rem;
+    letter-spacing: var(--h1-space);
   }
 
   .UpNav {
@@ -363,16 +363,16 @@
 @media (max-width: 780px) {
   /* Skills */
   .skills h2 {
-    font-size: 4rem;
+    font-size: min(4rem, 13vw);
     padding: 1rem 1.5rem 0rem 1.5rem;
-    letter-spacing: -0.3rem;
+    letter-spacing: var(--h1-space);
   }
 
   /* Progress Bar */
   .progressBar h3 {
     font-size: 3.5rem;
     padding: 1rem 1.5rem 0rem 1.5rem;
-    letter-spacing: -0.3rem;
+    letter-spacing: var(--h1-space);
   }
 
   .subtitle {
@@ -420,15 +420,22 @@
 
   /* Experiences */
   .experiences {
-    padding: 3rem 1.5rem;
+    padding: 4rem 1.5rem;
   }
 
   .experiences h2 {
-    font-size: 2.8rem;
+    font-size: 3rem;
+    margin-bottom: 2.5rem;
   }
 
-  .experiences-grid {
-    gap: 2rem;
+  .job {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+    padding: 2rem 0;
+  }
+
+  .job .company {
+    font-size: 2rem;
   }
 
   /* Contact */
@@ -477,7 +484,7 @@
 
   .projects h2 {
     font-size: 4rem;
-    letter-spacing: -0.3rem;
+    letter-spacing: var(--h1-space);
   }
 
   .project-phrase {
@@ -584,7 +591,7 @@
 
   header h1 {
     font-size: 2.5rem;
-    letter-spacing: -0.2rem;
+    letter-spacing: var(--h1-space);
   }
 
   .introTittle span:first-child {
@@ -695,7 +702,7 @@
 @media (max-width: 420px) {
   header h1 {
     font-size: 2.1rem;
-    letter-spacing: -0.2rem;
+    letter-spacing: var(--h1-space);
   }
 
   .menu {
