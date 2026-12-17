@@ -292,9 +292,10 @@ const categoryLabels = {
 // Load projects from JSON
 async function loadProjects() {
   try {
-    const response = await fetch('data/projects.json');
+    const response = await fetch('data/projects.json', { cache: 'no-cache' });
     const data = await response.json();
-    return data.projects;
+    // Newest first: by year, then the last one added
+    return data.projects.sort((a, b) => b.date - a.date || b.id - a.id);
   } catch (error) {
     console.error('Error loading projects:', error);
     return [];

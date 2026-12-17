@@ -1,11 +1,50 @@
 {
   "projects": [
     {
-      "id": 1,
+      "id": 13,
+      "title": "ORBIT",
+      "description": "Local-first desktop app for Windows that brings daily planning, journal, habits, goals, calendar and reading together in one place. It needs no account or cloud: it runs its own MongoDB on the user's computer and works offline.",
+      "date": "2026",
+      "technologies": [
+        "Electron",
+        "React",
+        "TypeScript",
+        "Vite",
+        "MongoDB",
+        "Zod",
+        "Vitest"
+      ],
+      "category": "fullstack",
+      "image": "assets/images/projects/orbit.jpg",
+      "links": {
+        "demo": "#",
+        "github": "https://github.com/Dpinto9/orbit-releases"
+      }
+    },
+    {
+      "id": 12,
+      "title": "Fátima Pinheiro Massagista",
+      "description": "Website for a massage therapist in Alverca do Ribatejo, presenting treatments, prices and contacts. Visitors start a booking on WhatsApp in one click.",
+      "category": "frontend",
+      "image": "assets/images/projects/massagista.jpg",
+      "date": "2026",
+      "technologies": [
+        "Next.js",
+        "Tailwind CSS",
+        "Vercel",
+        "TypeScript"
+      ],
+      "links": {
+        "demo": "https://www.fatimamassagista.com/",
+        "github": "#"
+      }
+    },
+    {
+      "id": 11,
       "title": "DERACKETS",
       "description": "Website and management platform for a Portuguese padel sportswear brand, designed and built from scratch. Visitors discover the collections and the events where the brand will be present, and order through Instagram.",
       "category": "fullstack",
-      "image": "assets/images/projects/derackets.png",
+      "image": "assets/images/projects/derackets.jpg",
       "date": "2026",
       "technologies": [
         "Next.js",
@@ -23,50 +62,33 @@
       }
     },
     {
-      "id": 2,
-      "title": "Fátima Pinheiro Massagista",
-      "description": "Website for a massage therapist in Alverca do Ribatejo, presenting treatments, prices and contacts. Visitors start a booking on WhatsApp in one click.",
-      "category": "frontend",
-      "image": "assets/images/projects/massagista.png",
+      "id": 10,
+      "title": "Realtime Chat",
+      "description": "Private chat for two people, with no account needed. Each room and its messages disappear after 10 minutes, or sooner if someone deletes it.",
+      "category": "fullstack",
+      "image": "assets/images/projects/chat.jpg",
       "date": "2026",
       "technologies": [
         "Next.js",
+        "TypeScript",
+        "Upstash Redis",
+        "Upstash Realtime",
         "Tailwind CSS",
-        "Vercel",
-        "TypeScript"
-      ],
-      "links": {
-        "demo": "https://www.fatimamassagista.com/",
-        "github": "#"
-      }
-    },
-    {
-      "id": 3,
-      "title": "Subscription Tracker API",
-      "description": "REST API that keeps track of recurring subscriptions and warns users by email before each renewal, so no charge comes as a surprise.",
-      "category": "backend",
-      "image": "assets/images/projects/subscriptions.png",
-      "date": "2026",
-      "technologies": [
-        "Node.js",
-        "Express.js",
-        "MongoDB",
-        "JWT",
-        "Upstash",
-        "Arcjet",
-        "Nodemailer"
+        "Zod",
+        "Elysia",
+        "TanStack Query"
       ],
       "links": {
         "demo": "#",
-        "github": "https://github.com/Dpinto9/subscrition-tracker"
+        "github": "https://github.com/Dpinto9/realtime_chat"
       }
     },
     {
-      "id": 4,
+      "id": 9,
       "title": "Reflectum — Notion-Style Workspace",
       "description": "Notion-inspired workspace for writing and organising notes. Pages can be nested inside each other, customised with covers and icons, and shared through a public link.",
       "category": "fullstack",
-      "image": "https://github.com/user-attachments/assets/25cd63cf-afec-4f3e-8cf8-de915f177ba9",
+      "image": "assets/images/projects/reflectum.jpg",
       "date": "2026",
       "technologies": [
         "Next.js",
@@ -86,33 +108,90 @@
       }
     },
     {
-      "id": 5,
-      "title": "Realtime Chat",
-      "description": "Private chat for two people, with no account needed. Each room and its messages disappear after 10 minutes, or sooner if someone deletes it.",
-      "category": "fullstack",
-      "image": "https://github.com/user-attachments/assets/32998e3d-8056-4bb0-86d8-0eaa03d39ffc",
+      "id": 8,
+      "title": "SpinPick — Lucky Wheel Chooser",
+      "description": "Chrome extension that helps people decide by spinning a wheel with their own options. Published on the Chrome Web Store.",
+      "category": "frontend",
+      "image": "assets/images/projects/spinpick.jpg",
       "date": "2026",
       "technologies": [
-        "Next.js",
-        "TypeScript",
-        "Upstash Redis",
-        "Upstash Realtime",
-        "Tailwind CSS",
-        "Zod",
-        "Elysia",
-        "TanStack Query"
+        "JavaScript",
+        "HTML",
+        "CSS",
+        "Chrome Extension API",
+        "Chart.js"
+      ],
+      "links": {
+        "demo": "https://chromewebstore.google.com/detail/spinpick-lucky-wheel-choo/jegkkmdeodigdlkigpeobbjmegpigoof",
+        "github": "https://github.com/Dpinto9/SpinPick-Lucky-Wheel-Chooser"
+      }
+    },
+    {
+      "id": 7,
+      "title": "Subscription Tracker API",
+      "description": "REST API that keeps track of recurring subscriptions and warns users by email before each renewal, so no charge comes as a surprise.",
+      "category": "backend",
+      "image": "assets/images/projects/subscriptions.jpg",
+      "date": "2026",
+      "technologies": [
+        "Node.js",
+        "Express.js",
+        "MongoDB",
+        "JWT",
+        "Upstash",
+        "Arcjet",
+        "Nodemailer"
       ],
       "links": {
         "demo": "#",
-        "github": "https://github.com/Dpinto9/realtime_chat"
+        "github": "https://github.com/Dpinto9/subscrition-tracker"
       }
     },
     {
       "id": 6,
+      "title": "Volta: Scroll Volume Controller",
+      "description": "Chrome extension that changes video volume with the mouse wheel on YouTube, Twitch, Netflix and Kick. Published on the Chrome Web Store, with 85 users.",
+      "category": "frontend",
+      "image": "assets/images/projects/volta.jpg",
+      "date": "2025",
+      "technologies": [
+        "JavaScript",
+        "HTML",
+        "CSS",
+        "DOM API",
+        "Chrome Extension API"
+      ],
+      "links": {
+        "demo": "https://chromewebstore.google.com/detail/ekkkmkejlkfjfdjingbmmagnncglbgao",
+        "github": "https://github.com/Dpinto9/Extension_scroll-volume-videos"
+      }
+    },
+    {
+      "id": 5,
+      "title": "Wishlist Web App",
+      "description": "Web app for sharing a wishlist with friends and family. Visitors reserve a gift or mark it as bought, so nobody buys the same one twice.",
+      "category": "fullstack",
+      "image": "assets/images/projects/wishlist.jpg",
+      "date": "2025",
+      "technologies": [
+        "Node.js",
+        "Express.js",
+        "Firebase",
+        "JavaScript",
+        "HTML",
+        "CSS"
+      ],
+      "links": {
+        "demo": "#",
+        "github": "https://github.com/Dpinto9/Wishlist-App"
+      }
+    },
+    {
+      "id": 4,
       "title": "Smart Access Control System (IoT + Cloud)",
       "description": "Door access system that connects an ESP32 device to a cloud API. People unlock the door with a PIN, a temporary QR code or both, and administrators control access and review every attempt online.",
       "category": "iot",
-      "image": "assets/images/projects/lock.png",
+      "image": "assets/images/projects/lock.jpg",
       "date": "2025",
       "technologies": [
         "Python",
@@ -133,69 +212,28 @@
       }
     },
     {
-      "id": 7,
-      "title": "Wishlist Web App",
-      "description": "Web app for sharing a wishlist with friends and family. Visitors reserve a gift or mark it as bought, so nobody buys the same one twice.",
-      "category": "fullstack",
-      "image": "assets/images/projects/wishlist.png",
-      "date": "2025",
-      "technologies": [
-        "Node.js",
-        "Express.js",
-        "Firebase",
-        "JavaScript",
-        "HTML",
-        "CSS"
-      ],
-      "links": {
-        "demo": "#",
-        "github": "https://github.com/Dpinto9/Wishlist-App"
-      }
-    },
-    {
-      "id": 8,
-      "title": "SpinPick — Lucky Wheel Chooser",
-      "description": "Chrome extension that helps people decide by spinning a wheel with their own options. Published on the Chrome Web Store.",
+      "id": 3,
+      "title": "Vinyl Player",
+      "description": "Music player for the browser that looks and behaves like a record player, built without any framework.",
       "category": "frontend",
-      "image": "assets/images/projects/spinpick.png",
-      "date": "2026",
+      "image": "assets/images/projects/vinyl.jpg",
+      "date": "2024",
       "technologies": [
-        "JavaScript",
-        "HTML",
         "CSS",
-        "Chrome Extension API",
-        "Chart.js"
+        "JavaScript",
+        "HTML"
       ],
       "links": {
-        "demo": "https://chromewebstore.google.com/detail/spinpick-lucky-wheel-choo/jegkkmdeodigdlkigpeobbjmegpigoof",
-        "github": "https://github.com/Dpinto9/SpinPick-Lucky-Wheel-Chooser"
+        "demo": "https://dpinto9.github.io/VinylPlayer-CssJS/",
+        "github": "https://github.com/Dpinto9/VinylPlayer-CssJS"
       }
     },
     {
-      "id": 9,
-      "title": "Volta: Scroll Volume Controller",
-      "description": "Chrome extension that changes video volume with the mouse wheel on YouTube, Twitch, Netflix and Kick. Published on the Chrome Web Store, with 85 users.",
-      "category": "frontend",
-      "image": "assets/images/projects/scroll.png",
-      "date": "2025",
-      "technologies": [
-        "JavaScript",
-        "HTML",
-        "CSS",
-        "DOM API",
-        "Chrome Extension API"
-      ],
-      "links": {
-        "demo": "https://chromewebstore.google.com/detail/ekkkmkejlkfjfdjingbmmagnncglbgao",
-        "github": "https://github.com/Dpinto9/Extension_scroll-volume-videos"
-      }
-    },
-    {
-      "id": 10,
+      "id": 2,
       "title": "Sports Facilities Management System (API + CLI)",
       "description": "REST API and console client for managing football stadiums, built with .NET 8 and MySQL.",
       "category": "backend",
-      "image": "assets/images/projects/stadiums.png",
+      "image": "assets/images/projects/stadiums.jpg",
       "date": "2024",
       "technologies": [
         ".NET 8",
@@ -212,28 +250,11 @@
       }
     },
     {
-      "id": 11,
-      "title": "Vinyl Player",
-      "description": "Music player for the browser that looks and behaves like a record player, built without any framework.",
-      "category": "frontend",
-      "image": "assets/images/projects/vinyl.png",
-      "date": "2024",
-      "technologies": [
-        "CSS",
-        "JavaScript",
-        "HTML"
-      ],
-      "links": {
-        "demo": "https://dpinto9.github.io/VinylPlayer-CssJS/",
-        "github": "https://github.com/Dpinto9/VinylPlayer-CssJS"
-      }
-    },
-    {
-      "id": 12,
+      "id": 1,
       "title": "Snake Game",
       "description": "The classic snake game for the browser, written in plain JavaScript with its own sprites and sounds.",
       "category": "frontend",
-      "image": "assets/images/projects/snake.png",
+      "image": "assets/images/projects/snake.jpg",
       "date": "2024",
       "technologies": [
         "JavaScript",
@@ -243,27 +264,6 @@
       "links": {
         "demo": "https://dpinto9.github.io/Snake-Game-v2/",
         "github": "https://github.com/Dpinto9/Snake-Game-v2"
-      }
-    },
-    {
-      "id": 13,
-      "title": "ORBIT",
-      "description": "Local-first desktop app for Windows that brings daily planning, journal, habits, goals, calendar and reading together in one place. It needs no account or cloud: it runs its own MongoDB on the user's computer and works offline.",
-      "date": "2026",
-      "technologies": [
-        "Electron",
-        "React",
-        "TypeScript",
-        "Vite",
-        "MongoDB",
-        "Zod",
-        "Vitest"
-      ],
-      "category": "fullstack",
-      "image": "https://placehold.co/600x400?text=No+Image",
-      "links": {
-        "demo": "#",
-        "github": "https://github.com/Dpinto9/orbit-releases"
       }
     }
   ]

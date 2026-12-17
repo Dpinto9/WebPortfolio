@@ -25,7 +25,7 @@ My personal website, with my experience, projects and CV. Made with HTML, CSS an
 
 **No framework.** It is one page that changes a few times a year. Without dependencies there is nothing to update and nothing to build, and GitHub Pages serves the files as they are.
 
-**Projects are data.** They live in `data/projects.json` and the page draws them. Adding a project doesn't touch the HTML, and another program can update the list.
+**Projects are data.** They live in `data/projects.json` and the page draws them. Adding a project doesn't touch the HTML, and another program can update the list. The page shows the newest first.
 
 **No server for the contact form.** It writes an email instead of storing messages, so the site keeps no personal data.
 
@@ -39,7 +39,7 @@ Add an entry to `data/projects.json`:
   "title": "Project name",
   "description": "What it does and who it is for.",
   "category": "fullstack",
-  "image": "assets/images/projects/name.png",
+  "image": "assets/images/projects/name.jpg",
   "date": "2026",
   "technologies": ["TypeScript", "Next.js"],
   "links": { "demo": "https://example.com", "github": "#" }
