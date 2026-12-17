@@ -285,7 +285,8 @@ if (homeSection) observer.observe(homeSection);
 const categoryLabels = {
   frontend: 'Frontend',
   backend: 'Backend',
-  fullstack: 'Full Stack'
+  fullstack: 'Full Stack',
+  iot: 'IoT'
 };
 
 // Load projects from JSON
@@ -333,7 +334,7 @@ const techBadges = {
 function createProjectCard(project) {
   const techTags = project.technologies
     .map(tech => {
-      const badge = techBadges[tech] || `https://img.shields.io/badge/${tech.replace(/\s+/g, '_')}-999999?style=for-the-badge`;
+      const badge = techBadges[tech] || `https://img.shields.io/badge/${encodeURIComponent(tech.replace(/-/g, '--').replace(/\s+/g, '_'))}-999999?style=for-the-badge`;
       return `<div class="card"><img src="${badge}" alt="${tech}"></div>`;
     })
     .join('');

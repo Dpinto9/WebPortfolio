@@ -2,8 +2,8 @@
   "projects": [
     {
       "id": 1,
-      "title": "DERACKETS Streetwear E-Commerce",
-      "description": "Designed and developed a premium streetwear e-commerce platform from concept to production. Built with Next.js, TypeScript, and Tailwind CSS, featuring a responsive storefront, events and products catalog, inventory management, and a modern brand-focused user experience. Optimized for performance, SEO, and mobile-first shopping.",
+      "title": "DERACKETS",
+      "description": "Website and management platform for a Portuguese padel sportswear brand, designed and built from scratch. Visitors discover the collections and the events where the brand will be present, and order through Instagram.",
       "category": "fullstack",
       "image": "assets/images/projects/derackets.png",
       "date": "2026",
@@ -14,7 +14,8 @@
         "Tailwind CSS",
         "Vercel",
         "MongoDB",
-        "JWT"
+        "Cloudinary",
+        "Nodemailer"
       ],
       "links": {
         "demo": "https://derackets.com",
@@ -24,11 +25,16 @@
     {
       "id": 2,
       "title": "Fátima Pinheiro Massagista",
-      "description": "Built a conversion-focused landing page for a massage therapy business, designed to increase client bookings through a clean, calming UI and strong call-to-action flow. Developed with Next.js and deployed on Vercel, prioritizing performance, SEO, and mobile-first design to ensure a smooth user experience across all devices.",
+      "description": "Website for a massage therapist in Alverca do Ribatejo, presenting treatments, prices and contacts. Visitors start a booking on WhatsApp in one click.",
       "category": "frontend",
       "image": "assets/images/projects/massagista.png",
       "date": "2026",
-      "technologies": ["Next.js", "Tailwind CSS", "Vercel"],
+      "technologies": [
+        "Next.js",
+        "Tailwind CSS",
+        "Vercel",
+        "TypeScript"
+      ],
       "links": {
         "demo": "https://www.fatimamassagista.com/",
         "github": "#"
@@ -37,9 +43,9 @@
     {
       "id": 3,
       "title": "Subscription Tracker API",
-      "description": "Production-ready RESTful API for tracking and managing recurring subscriptions. Features JWT authentication, automated email reminders via Upstash Workflows, full CRUD operations, bot detection and rate limiting with Arcjet, and a modular MVC architecture.",
+      "description": "REST API that keeps track of recurring subscriptions and warns users by email before each renewal, so no charge comes as a surprise.",
       "category": "backend",
-      "image": "https://placehold.co/600x400?text=No+Image",
+      "image": "assets/images/projects/subscriptions.png",
       "date": "2026",
       "technologies": [
         "Node.js",
@@ -58,7 +64,7 @@
     {
       "id": 4,
       "title": "Reflectum — Notion-Style Workspace",
-      "description": "Full-stack Notion-inspired workspace with block-based rich text editing, real-time data handling via Convex, user authentication with Clerk, file uploads via Edge Store, nested pages, archive and restore workflows, and a responsive UI with light and dark themes.",
+      "description": "Notion-inspired workspace for writing and organising notes. Pages can be nested inside each other, customised with covers and icons, and shared through a public link.",
       "category": "fullstack",
       "image": "https://github.com/user-attachments/assets/25cd63cf-afec-4f3e-8cf8-de915f177ba9",
       "date": "2026",
@@ -69,8 +75,10 @@
         "Convex",
         "Clerk",
         "Edge Store",
+        "BlockNote",
         "Tailwind CSS",
-        "shadcn/ui"
+        "shadcn/ui",
+        "Zustand"
       ],
       "links": {
         "demo": "#",
@@ -80,7 +88,7 @@
     {
       "id": 5,
       "title": "Realtime Chat",
-      "description": "Lightweight real-time chat application with room-based messaging and presence, built with Next.js and powered by Upstash Realtime and Upstash Redis. Features input validation with Zod, server-side API routes, and a clean responsive interface.",
+      "description": "Private chat for two people, with no account needed. Each room and its messages disappear after 10 minutes, or sooner if someone deletes it.",
       "category": "fullstack",
       "image": "https://github.com/user-attachments/assets/32998e3d-8056-4bb0-86d8-0eaa03d39ffc",
       "date": "2026",
@@ -90,7 +98,9 @@
         "Upstash Redis",
         "Upstash Realtime",
         "Tailwind CSS",
-        "Zod"
+        "Zod",
+        "Elysia",
+        "TanStack Query"
       ],
       "links": {
         "demo": "#",
@@ -100,11 +110,23 @@
     {
       "id": 6,
       "title": "Smart Access Control System (IoT + Cloud)",
-      "description": "Complete access-control system integrating an ESP32 IoT device with Google Cloud. Features QR and PIN-based multi-factor authentication, secure API communication, and real-time access logging.",
+      "description": "Door access system that connects an ESP32 device to a cloud API. People unlock the door with a PIN, a temporary QR code or both, and administrators control access and review every attempt online.",
       "category": "iot",
       "image": "assets/images/projects/lock.png",
       "date": "2025",
-      "technologies": ["Flask", "Firebase", "ESP32", "JWT", "2FA", "Docker"],
+      "technologies": [
+        "Python",
+        "Flask",
+        "JavaScript",
+        "HTML",
+        "Firebase",
+        "Google Cloud Platform",
+        "2FA",
+        "ESP32 (C/C++, Arduino)",
+        "Postman",
+        "Git",
+        "PlatformIO"
+      ],
       "links": {
         "demo": "#",
         "github": "https://github.com/Dpinto9/ApiLock"
@@ -112,12 +134,19 @@
     },
     {
       "id": 7,
-      "title": "Wishlist App",
-      "description": "Full-stack web app for managing personal wishlists with collaborative item reservation, real-time synchronization via Firebase, and intuitive UI.",
+      "title": "Wishlist Web App",
+      "description": "Web app for sharing a wishlist with friends and family. Visitors reserve a gift or mark it as bought, so nobody buys the same one twice.",
       "category": "fullstack",
       "image": "assets/images/projects/wishlist.png",
       "date": "2025",
-      "technologies": ["Node.js", "Express", "Firebase", "JavaScript", "CSS"],
+      "technologies": [
+        "Node.js",
+        "Express.js",
+        "Firebase",
+        "JavaScript",
+        "HTML",
+        "CSS"
+      ],
       "links": {
         "demo": "#",
         "github": "https://github.com/Dpinto9/Wishlist-App"
@@ -126,11 +155,17 @@
     {
       "id": 8,
       "title": "SpinPick — Lucky Wheel Chooser",
-      "description": "Chrome extension that helps users make decisions by spinning a customizable wheel. Add your options, spin, and let it pick. All logic runs locally in the browser with no data collection. Published on the Chrome Web Store.",
+      "description": "Chrome extension that helps people decide by spinning a wheel with their own options. Published on the Chrome Web Store.",
       "category": "frontend",
       "image": "assets/images/projects/spinpick.png",
       "date": "2026",
-      "technologies": ["JavaScript", "HTML", "CSS", "Chrome Extension API"],
+      "technologies": [
+        "JavaScript",
+        "HTML",
+        "CSS",
+        "Chrome Extension API",
+        "Chart.js"
+      ],
       "links": {
         "demo": "https://chromewebstore.google.com/detail/spinpick-lucky-wheel-choo/jegkkmdeodigdlkigpeobbjmegpigoof",
         "github": "https://github.com/Dpinto9/SpinPick-Lucky-Wheel-Chooser"
@@ -138,8 +173,8 @@
     },
     {
       "id": 9,
-      "title": "Browser Extension — Scroll-Based Video Volume Control",
-      "description": "Browser extension that allows users to control video volume using the mouse scroll wheel. Detects embedded video players and adjusts the volume in real time without interfering with native controls.",
+      "title": "Volta: Scroll Volume Controller",
+      "description": "Chrome extension that changes video volume with the mouse wheel on YouTube, Twitch, Netflix and Kick. Published on the Chrome Web Store, with 85 users.",
       "category": "frontend",
       "image": "assets/images/projects/scroll.png",
       "date": "2025",
@@ -151,23 +186,25 @@
         "Chrome Extension API"
       ],
       "links": {
-        "demo": "#",
+        "demo": "https://chromewebstore.google.com/detail/ekkkmkejlkfjfdjingbmmagnncglbgao",
         "github": "https://github.com/Dpinto9/Extension_scroll-volume-videos"
       }
     },
     {
       "id": 10,
       "title": "Sports Facilities Management System (API + CLI)",
-      "description": "RESTful API in .NET 8 for managing sports stadiums, including authentication, CRUD operations, and report generation via CLI in multiple formats (CSV, XML, HTML, XSLT).",
+      "description": "REST API and console client for managing football stadiums, built with .NET 8 and MySQL.",
       "category": "backend",
-      "image": "https://placehold.co/600x400?text=No+Image",
+      "image": "assets/images/projects/stadiums.png",
       "date": "2024",
       "technologies": [
         ".NET 8",
         "C#",
         "Entity Framework",
         "Postman",
-        "Visual Studio"
+        "Visual Studio",
+        "MySQL",
+        "JWT"
       ],
       "links": {
         "demo": "#",
@@ -177,11 +214,15 @@
     {
       "id": 11,
       "title": "Vinyl Player",
-      "description": "Web-based application that emulates the experience of a vinyl record player using only CSS and JavaScript. A frontend demonstration of animation, interactivity, and audio handling.",
+      "description": "Music player for the browser that looks and behaves like a record player, built without any framework.",
       "category": "frontend",
       "image": "assets/images/projects/vinyl.png",
       "date": "2024",
-      "technologies": ["CSS", "JavaScript", "HTML"],
+      "technologies": [
+        "CSS",
+        "JavaScript",
+        "HTML"
+      ],
       "links": {
         "demo": "https://dpinto9.github.io/VinylPlayer-CssJS/",
         "github": "https://github.com/Dpinto9/VinylPlayer-CssJS"
@@ -190,11 +231,15 @@
     {
       "id": 12,
       "title": "Snake Game",
-      "description": "A modern browser-based take on the classic snake game built with vanilla JavaScript. The player navigates the snake around the grid, eats food to grow, and must avoid colliding with walls or itself.",
+      "description": "The classic snake game for the browser, written in plain JavaScript with its own sprites and sounds.",
       "category": "frontend",
       "image": "assets/images/projects/snake.png",
       "date": "2024",
-      "technologies": ["JavaScript", "HTML", "CSS"],
+      "technologies": [
+        "JavaScript",
+        "HTML",
+        "CSS"
+      ],
       "links": {
         "demo": "https://dpinto9.github.io/Snake-Game-v2/",
         "github": "https://github.com/Dpinto9/Snake-Game-v2"
