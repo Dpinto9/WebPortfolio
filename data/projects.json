@@ -244,6 +244,27 @@
         "demo": "https://dpinto9.github.io/Snake-Game-v2/",
         "github": "https://github.com/Dpinto9/Snake-Game-v2"
       }
+    },
+    {
+      "id": 13,
+      "title": "ORBIT",
+      "description": "Local-first desktop app for Windows that brings daily planning, journal, habits, goals, calendar and reading together in one place. It needs no account or cloud: it runs its own MongoDB on the user's computer and works offline.",
+      "date": "2026",
+      "technologies": [
+        "Electron",
+        "React",
+        "TypeScript",
+        "Vite",
+        "MongoDB",
+        "Zod",
+        "Vitest"
+      ],
+      "category": "fullstack",
+      "image": "https://placehold.co/600x400?text=No+Image",
+      "links": {
+        "demo": "#",
+        "github": "https://github.com/Dpinto9/orbit-releases"
+      }
     }
   ]
 }
