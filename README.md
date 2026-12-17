@@ -48,7 +48,7 @@ Add an entry to `data/projects.json`:
 
 `category` can be `frontend`, `backend`, `fullstack` or `iot`. Use `#` when there is no link, and the button appears disabled.
 
-Technologies get a badge by themselves. To choose its colour and logo, add it to `techBadges` in `script.js`.
+Technologies get a badge by themselves. To choose its colour and logo, add it to `techBadges` in `script.js`. The moving strip and the language bar come from `skills` and `languages`, in the same file.
 
 ## Run it locally
 

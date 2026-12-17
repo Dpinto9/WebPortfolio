@@ -554,39 +554,55 @@ header h1 {
 }
 
 .carousel {
-  padding: 1rem 3rem;
+  --gap: 1rem;
   display: flex;
-  overflow-x: auto;
+  padding: 2.5rem 0;
+  overflow: hidden;
+  -webkit-mask-image: linear-gradient(to right, transparent, #000 8%, #000 92%, transparent);
+  mask-image: linear-gradient(to right, transparent, #000 8%, #000 92%, transparent);
 }
 
-.carousel::-webkit-scrollbar {
-  display: none;
-}
-
+/* Each group ends with one gap, so the loop joins with the same space */
 .group {
   display: flex;
-  animation: spin 20s infinite linear;
-  gap: 1em;
-  padding-right: 1em;
+  flex: none;
+  gap: var(--gap);
+  padding-right: var(--gap);
+  animation: spin 60s infinite linear;
 }
 
 .carousel:hover .group {
   animation-play-state: paused;
 }
 
-.card:hover {
-  transform: scale(1.1);
+.card {
+  flex: none;
   transition: transform 0.3s ease;
-  cursor: pointer;
 }
 
-.card {
-  flex: 0 0 5em;
-  height: auto;
-  padding: 1em;
-  border-radius: 0.2em;
-  text-align: center;
-  align-content: center;
+.card:hover {
+  transform: scale(1.1);
+}
+
+.carousel .card img {
+  display: block;
+  width: auto;
+  height: 36px;
+  border-radius: 4px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .carousel {
+    overflow-x: auto;
+  }
+
+  .group {
+    animation: none;
+  }
+
+  .group[aria-hidden] {
+    display: none;
+  }
 }
 
 /* ===================================
@@ -621,104 +637,99 @@ header h1 {
 
 .bar {
   display: flex;
-  align-items: center;
-  justify-content: center;
   width: 80%;
-  display: flex;
   height: 35px;
-  background: #e0e0e0;
+  margin-top: 2.5rem;
   border-radius: 20px;
-  overflow: hidden;
-  box-shadow: 0 10px 20px -10px #080807;
+  box-shadow: 0 10px 20px -10px var(--black);
 }
 
 .lang {
-  height: 100%;
+  position: relative;
+  flex: var(--share) 1 0;
+  min-width: 10px;
+  background: var(--color);
+  transition: opacity 0.2s ease;
+}
+
+.lang:first-child {
+  border-radius: 20px 0 0 20px;
+}
+
+.lang:last-child {
+  border-radius: 0 20px 20px 0;
+}
+
+/* Name and percentage over the colour */
+.lang::after {
+  content: attr(data-label);
+  position: absolute;
+  bottom: calc(100% + 10px);
+  left: 50%;
+  padding: 0.35rem 0.8rem;
+  border-radius: 20px;
+  background: var(--black);
+  color: var(--white);
+  font-size: 0.9rem;
+  font-weight: 600;
+  white-space: nowrap;
+  opacity: 0;
+  transform: translate(-50%, 4px);
+  transition: opacity 0.2s ease, transform 0.2s ease;
+  pointer-events: none;
+}
+
+/* The last ones are thin and near the edge: their label opens to the left */
+.lang.edge::after {
+  left: auto;
+  right: 0;
+  transform: translate(0, 4px);
+}
+
+.lang.active::after {
+  opacity: 1;
+  transform: translate(-50%, 0);
+}
+
+.lang.edge.active::after {
+  transform: none;
+}
+
+.display.picking .lang:not(.active),
+.display.picking .subtitle div:not(.active) {
+  opacity: 0.25;
 }
 
 .subtitle {
-  display: grid;
-  grid-template-columns: repeat(4, 1fr);
-  gap: 8px 15px;
-  justify-items: start;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.5rem 1.8rem;
+  width: 80%;
   margin-top: 15px;
-  font-size: 14px;
+  font-size: 1rem;
   color: var(--black);
 }
 
 .subtitle div {
   display: flex;
   align-items: center;
-  gap: 6px;
+  transition: opacity 0.2s ease;
 }
 
 .dot {
-  width: 1vh;
-  height: 1vh;
+  width: 10px;
+  height: 10px;
+  margin-right: 0.5rem;
   border-radius: 50%;
-  display: inline-block;
-}
-
-.dot:hover {
-  transform: scale(1.2);
-  transition: transform 0.2s ease;
-  cursor: pointer;
+  background: var(--color);
 }
 
 .percent {
-  margin-left: auto;
+  margin-left: 0.35rem;
+  color: #767676;
 }
-
-.html {
-  background: #f16529;
-}
-.js {
-  background: #f7df1e;
-}
-.python {
-  background: #3572a5;
-}
-.css {
-  background: #f129d0;
-}
-.php {
-  background: #787cb5;
-}
-.csharp {
-  background: #68217a;
-}
-.ts {
-  background: #3178c6;
-}
-.cpp {
-  background: #00599c;
-}
-
-.dot.html {
-  background: #f16529;
-}
-.dot.js {
-  background: #f7df1e;
-}
-.dot.python {
-  background: #3572a5;
-}
-.dot.css {
-  background: #f129d0;
-}
-.dot.php {
-  background: #787cb5;
-}
-.dot.csharp {
-  background: #68217a;
-}
-.dot.ts {
-  background: #3178c6;
-}
-.dot.cpp {
-  background: #00599c;
-}
-
+
 /* ===================================
            PROJECTS SECTION
    =================================== */

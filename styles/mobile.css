@@ -376,7 +376,8 @@
   }
 
   .subtitle {
-    grid-template-columns: repeat(2, 1fr);
+    gap: 0.4rem 1.2rem;
+    width: 88%;
   }
 }
 

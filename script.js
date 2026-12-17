@@ -328,8 +328,72 @@ const techBadges = {
   'JWT': 'https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white',
   'GSAP': 'https://img.shields.io/badge/GSAP-88CE02?style=for-the-badge&logo=greensock&logoColor=white',
   'DOM API': 'https://img.shields.io/badge/DOM_API-E34F26?style=for-the-badge&logo=html5&logoColor=white',
+  'Next.js': 'https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white',
+  'Tailwind CSS': 'https://img.shields.io/badge/Tailwind_CSS-0F172A?style=for-the-badge&logo=tailwindcss&logoColor=06B6D4',
+  'Express.js': 'https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white',
+  'C#': 'https://img.shields.io/badge/C%23-68217A?style=for-the-badge',
+  '.NET': 'https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white',
+  'Oracle APEX': 'https://img.shields.io/badge/Oracle_APEX-C74634?style=for-the-badge',
+  'PL/SQL': 'https://img.shields.io/badge/PL%2FSQL-C74634?style=for-the-badge',
+  'Oracle Database': 'https://img.shields.io/badge/Oracle_Database-312D2A?style=for-the-badge',
+  'SQL': 'https://img.shields.io/badge/SQL-4B5563?style=for-the-badge',
+  'Firebase': 'https://img.shields.io/badge/Firebase-DD2C00?style=for-the-badge&logo=firebase&logoColor=white',
+  'Google Cloud': 'https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white',
+  'Electron': 'https://img.shields.io/badge/Electron-2B2E3A?style=for-the-badge&logo=electron&logoColor=9FEAF9',
+  'Docker': 'https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white',
+  'Postman': 'https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white',
+  'K6': 'https://img.shields.io/badge/K6-7D64FF?style=for-the-badge&logo=k6&logoColor=white',
+  'Vercel': 'https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white',
   'Chrome Extension API': 'https://img.shields.io/badge/Chrome_Extension-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white'
 };
+
+// Technologies of the moving strip, in order
+const skills = [
+  'TypeScript', 'JavaScript', 'React', 'Next.js', 'Angular', 'Tailwind CSS', 'HTML5', 'CSS3',
+  'Node.js', 'Express.js', 'Python', 'Flask', 'C#', '.NET',
+  'Oracle APEX', 'PL/SQL', 'Oracle Database', 'SQL', 'MySQL', 'MongoDB', 'Firebase',
+  'Electron', 'Docker', 'Google Cloud', 'Vercel', 'Git', 'GitHub', 'Postman', 'K6', 'Figma'
+];
+
+// Share of code per language in my public repositories, the same as in my GitHub profile (December 2026)
+const languages = [
+  { name: 'TypeScript', share: 30.0, color: '#219ebc' },
+  { name: 'JavaScript', share: 21.6, color: '#ffb703' },
+  { name: 'HTML', share: 17.5, color: '#fb8500' },
+  { name: 'CSS', share: 15.7, color: '#126782' },
+  { name: 'Python', share: 7.2, color: '#8ecae6' },
+  { name: 'C#', share: 5.2, color: '#023047' },
+  { name: 'C++', share: 2.8, color: '#e85d04' }
+];
+
+// The same group three times, so the strip never shows a hole
+function renderSkills() {
+  const cards = skills.map(name => `<div class="card"><img src="${techBadges[name]}" alt="${name}"></div>`).join('');
+  document.querySelector('.carousel').innerHTML =
+    `<div class="group">${cards}</div>` + `<div class="group" aria-hidden="true">${cards}</div>`.repeat(2);
+}
+
+function renderLanguages() {
+  const display = document.querySelector('.display');
+  const percent = share => `${share.toFixed(1)}%`;
+
+  display.querySelector('.bar').innerHTML = languages.map(({ name, share, color }, i) =>
+    `<div class="lang${i > 3 ? ' edge' : ''}" data-lang="${i}" data-label="${name} ${percent(share)}" style="--share: ${share}; --color: ${color}"></div>`
+  ).join('');
+  display.querySelector('.subtitle').innerHTML = languages.map(({ name, share, color }, i) =>
+    `<div data-lang="${i}"><span class="dot" style="--color: ${color}"></span>${name}<span class="percent">${percent(share)}</span></div>`
+  ).join('');
+
+  // Pointing at a colour or at its name picks that language in both places
+  const pick = event => {
+    const picked = event.target.closest('[data-lang]')?.dataset.lang;
+    display.classList.toggle('picking', picked !== undefined);
+    display.querySelectorAll('[data-lang]').forEach(el => el.classList.toggle('active', el.dataset.lang === picked));
+  };
+  display.addEventListener('pointerover', pick);
+  document.addEventListener('pointerdown', pick);
+  display.addEventListener('pointerleave', event => event.pointerType === 'mouse' && pick({ target: document.body }));
+}
 
 // Create project card HTML
 function createProjectCard(project) {
@@ -500,6 +564,9 @@ function initProjectFilters() {
 
 // Initialize everything when DOM is ready
 document.addEventListener('DOMContentLoaded', async () => {
+  renderSkills();
+  renderLanguages();
+
   // Load and render projects
   const projects = await loadProjects();
   renderProjects(projects);
